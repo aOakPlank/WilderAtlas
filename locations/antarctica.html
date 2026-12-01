@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ANTARCTICA — WILDER ATLAS · expedition 02</title>
+<meta name="description" content="ANTARCTICA — a continent wearing a two-mile ice coat. WILDER ATLAS, expedition 02 of 06.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>❄</text></svg>">
+<link rel="stylesheet" href="../css/location.css">
+<noscript>
+  <style>
+    .preloader{ display:none !important; }
+    [data-reveal]{ opacity:1 !important; transform:none !important; }
+  </style>
+</noscript>
+</head>
+<body data-theme="antarctica" data-fx="snow" data-fx2="snow">
+
+<!-- ══════════════════ PRELOADER ══════════════════ -->
+<div class="preloader" id="preloader">
+  <canvas id="loader-starfield"></canvas>
+  <div class="loader-slot">
+    <div class="loader-word" aria-hidden="true">ANTARCTICA</div>
+    <div class="loader-bar"><span id="loader-fill"></span></div>
+    <div class="loader-meta">
+      <span id="loader-pct">00</span>
+      <span id="loader-count">expedition 02 — 90.0000° S</span>
+    </div>
+  </div>
+</div>
+
+<!-- ══════════════════ CURSOR + VIGNETTE ══════════════════ -->
+<div class="cursor-dot" id="cursorDot"></div>
+<div class="cursor-ring" id="cursorRing"></div>
+<div class="vignette"></div>
+
+<!-- ══════════════════ 00 · HERO ══════════════════ -->
+<header class="loc-hero panel" id="top">
+  <div class="hero-media">
+    <img class="hero-img" src="../assets/ant-01-hero.jpg" alt="A vast flat iceberg drifting through dark polar water">
+    <div class="hero-tint"></div>
+  </div>
+  <canvas id="heroFx" class="fx-canvas" aria-hidden="true"></canvas>
+
+  <div class="lochead mono">
+    <a href="../index.html" data-atlas><span class="lh-arrow">←</span> the atlas</a>
+    <span>expedition <span class="lh-idx">02</span> / 06</span>
+  </div>
+
+  <div class="hero-inner">
+    <p class="hero-eyebrow mono" data-reveal>wilder atlas · 90.0000° S — the geographic South Pole</p>
+    <h1 class="hero-title" style="--n:10" aria-label="ANTARCTICA">
+      <span class="hero-line"><span class="w">A</span><span class="w">N</span><span class="w">T</span><span class="w">A</span><span class="w">R</span><span class="w">C</span><span class="w">T</span><span class="w">I</span><span class="w">C</span><span class="w">A</span></span>
+    </h1>
+    <p class="hero-sub">
+      <span class="hero-sub-line"><span>The coldest, driest, windiest place on Earth</span></span>
+      <span class="hero-sub-line"><span>still keeps the planet's oldest memories,</span></span>
+      <span class="hero-sub-line"><span>filed neatly, on ice.</span></span>
+    </p>
+    <a class="btn-hero magnetic" href="#notes" data-cursor="south">
+      <span class="btn-fill"></span>
+      <span class="btn-txt">head south</span>
+      <span class="btn-arrow">↓</span>
+    </a>
+  </div>
+
+  <div class="hero-foot mono">
+    <span>scroll to move&nbsp;&nbsp;<span class="hf-key">↓</span></span>
+    <span class="hf-latlong">90.0000° S &nbsp;·&nbsp; every direction is north</span>
+    <span id="heroClock">--:--:-- local</span>
+  </div>
+  <div class="hero-fade" aria-hidden="true"></div>
+</header>
+
+<main>
+
+  <!-- ══════════════════ 01 · FIELD NOTES ══════════════════ -->
+  <section class="loc-notes panel" id="notes" data-surface="paper">
+    <div class="loc-bg" aria-hidden="true">WHITE&nbsp;SILENCE</div>
+
+    <div class="loc-copy">
+      <p class="mono kicker" data-reveal>01 — field notes</p>
+      <h2 class="loc-title" data-split>A continent wearing a two-mile ice coat.</h2>
+      <p class="loc-body" data-reveal>Everything south of sixty degrees is one vast glacier wearing a continent like a borrowed shirt. The ice averages nearly two kilometres thick, presses the bedrock down, and holds most of the fresh water on Earth in a single, patient, blue vault.</p>
+      <p class="loc-body em" data-reveal>No one lives here. No government owns it. A treaty signed in 1959 keeps the whole continent for science and penguins — arguably the best real-estate deal in history.</p>
+    </div>
+
+    <div class="loc-polaroid">
+      <figure class="polaroid" data-cursor="the locals">
+        <div class="polaroid-img"><img src="../assets/ant-02-colony.jpg" alt="A large emperor penguin colony with mountains behind"></div>
+        <figcaption class="mono">fig. 02 — the locals outnumber the scientists</figcaption>
+      </figure>
+    </div>
+
+    <div class="loc-fact mono" data-reveal>
+      <span class="fact-num">−<span data-count-to="89.2" data-decimals="1">0</span>°C</span>
+      <span class="fact-label">coldest air ever measured on Earth — Vostok Station, 1983</span>
+    </div>
+  </section>
+
+  <!-- ══════════════════ 02 · GALLERY ══════════════════ -->
+  <section class="loc-wander" id="gallery">
+    <div class="wander-pin">
+      <div class="wander-head">
+        <p class="mono kicker" data-reveal>02 — the gallery</p>
+        <h2 class="wander-title" data-split>Ice, in four of its moods.</h2>
+        <p class="wander-hint mono" data-reveal>keep scrolling — the trail bends sideways&nbsp;<span class="hf-key">→</span></p>
+      </div>
+
+      <div class="wander-track" id="wanderTrack">
+        <figure class="wander-card" data-cursor="view">
+          <div class="wander-img"><img src="../assets/ant-03-wall.jpg" alt="A massive blue iceberg wall rising from the sea" data-speed-x="-0.06"></div>
+          <figcaption><span class="wc-no mono">02.1</span><h3>The Wall</h3><p>Ninety percent of an iceberg is underwater. What you see is the penthouse; the foundation goes down another eight storeys.</p><span class="wc-tag mono">64.8° S · Weddell Sea</span></figcaption>
+        </figure>
+
+        <figure class="wander-card" data-cursor="view">
+          <div class="wander-img"><img src="../assets/ant-04-arch.jpg" alt="An iceberg with a natural arch and a leopard seal resting nearby" data-speed-x="0.08"></div>
+          <figcaption><span class="wc-no mono">02.2</span><h3>The Arch</h3><p>The sea carves doors into ice it plans to knock down. A leopard seal hauls out to supervise the demolition.</p><span class="wc-tag mono">65.1° S · Peninsula</span></figcaption>
+        </figure>
+
+        <figure class="wander-card" data-cursor="view">
+          <div class="wander-img"><img src="../assets/ant-05-raft.jpg" alt="Penguins standing together on a small floating ice chunk" data-speed-x="-0.05"></div>
+          <figcaption><span class="wc-no mono">02.3</span><h3>The Raft</h3><p>When the ice breaks up, it becomes public transport. The penguins have no opinions about the schedule and every opinion about the seating.</p><span class="wc-tag mono">66.5° S · Gerlache</span></figcaption>
+        </figure>
+
+        <figure class="wander-card is-last" data-cursor="view">
+          <div class="wander-img"><img src="../assets/ant-06-camp.jpg" alt="Tents pitched above a glacier melt hole" data-speed-x="0.06"></div>
+          <figcaption><span class="wc-no mono">02.4</span><h3>The Camp</h3><p>Field tents on the ice are libraries with a view: inside, a drilled core; outside, a hundred thousand years of weather waiting to be read.</p><span class="wc-tag mono">79.0° S · McMurdo Dry Valleys</span></figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════ 03 · THE COLD ══════════════════ -->
+  <section class="loc-deep panel" id="deep">
+    <div class="deep-media">
+      <img class="deep-img" src="../assets/ant-07-moraine.jpg" alt="A glacier moraine landscape of ice and dark stone" data-speed="-0.12">
+      <div class="deep-tint"></div>
+    </div>
+    <canvas id="deepFx" class="fx-canvas" aria-hidden="true"></canvas>
+
+    <div class="deep-copy">
+      <p class="mono kicker" data-reveal>03 — the cold</p>
+      <h2 class="deep-title" data-split>Keep scrolling. It gets colder.</h2>
+      <p class="deep-body" data-reveal>Antarctic cold is not a temperature, it's a personality. Katabatic winds pour off the plateau like water finding a drain, accelerating until the coast hoists the strongest sustained winds measured on the planet. In that air, exposed steel snaps and breath falls as glitter.</p>
+    </div>
+
+    <div class="deep-hud mono" aria-hidden="true">
+      <span class="hud-chip" id="hudLive" data-label="WIND" data-unit=" kt" data-min="12" data-max="92" data-step="14" data-round="0">WIND  45 kt</span>
+      <span class="hud-chip">ICE VOLUME&nbsp;&nbsp;26.5M km³</span>
+      <span class="hud-chip">Permanent residents&nbsp;&nbsp;0</span>
+    </div>
+
+    <div class="deep-meter" aria-hidden="true">
+      <span class="dm-now" id="meter" data-from="-2" data-to="-89.2" data-decimals="1">−2.0°C</span>
+      <span class="dm-label">air temperature, heading for the record</span>
+    </div>
+    <div class="deep-fade"></div>
+  </section>
+
+  <!-- ══════════════════ 04 · SCALE ══════════════════ -->
+  <section class="loc-stats panel" id="scale" data-surface="paper">
+    <p class="mono kicker" data-reveal>04 — scale</p>
+    <h2 class="stats-title" data-split>Numbers kept on ice.</h2>
+    <div class="stats-grid">
+      <div class="stat" data-reveal>
+        <span class="stat-val mono"><span data-count-to="60">0</span>%</span>
+        <span class="stat-key">of Earth's fresh water is locked in this one ice sheet</span>
+      </div>
+      <div class="stat" data-reveal>
+        <span class="stat-val mono"><span data-count-to="800">0</span>,000 yrs</span>
+        <span class="stat-key">of climate history in a single drilled ice core</span>
+      </div>
+      <div class="stat" data-reveal>
+        <span class="stat-val mono"><span data-count-to="14.2">0</span> M km²</span>
+        <span class="stat-key">a continent half again the size of Australia, owned by no one</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════ MARQUEE ══════════════════ -->
+  <div class="marquee-clip" aria-hidden="true">
+  <div class="marquee">
+    <div class="marquee-track" id="marqueeTrack">
+      <span>the&nbsp;white&nbsp;silence&nbsp;·&nbsp;</span><span class="mi">❄</span><span class="mi">❄</span>
+      <span>the&nbsp;white&nbsp;silence&nbsp;·&nbsp;</span><span class="mi">❄</span><span class="mi">❄</span>
+      <span>the&nbsp;white&nbsp;silence&nbsp;·&nbsp;</span><span class="mi">❄</span><span class="mi">❄</span>
+    </div>
+  </div>
+  </div>
+
+  <!-- ══════════════════ 05 · COLOPHON ══════════════════ -->
+  <footer class="loc-colophon panel" id="colophon">
+    <canvas id="ctaFx" class="fx-canvas" aria-hidden="true"></canvas>
+
+    <div class="colophon-inner">
+      <p class="mono kicker light" data-reveal>05 — colophon</p>
+      <h2 class="cta-title"><span data-split>Leave only footprints.</span><br><span data-split>The ice keeps them a century.</span></h2>
+      <p class="cta-sub" data-reveal>The treaty that governs this continent requires you to carry out everything you carried in — including, on inspection, your grey water. It is the cleanest rule ever written, and the planet's last best idea.</p>
+      <div class="next-links">
+        <a class="btn-hero magnetic" href="desert.html" data-cursor="warmer">
+          <span class="btn-fill"></span>
+          <span class="btn-txt">travel onward — desert</span>
+          <span class="btn-arrow">→</span>
+        </a>
+        <a class="btn-hero" href="../index.html" data-atlas data-cursor="all">
+          <span class="btn-fill"></span>
+          <span class="btn-txt">all expeditions</span>
+          <span class="btn-arrow">⌂</span>
+        </a>
+      </div>
+    </div>
+
+    <div class="colophon-foot mono">
+      <span>WILDER ATLAS — a field guide to the living earth</span>
+      <span>ph. placeholders → swap guide in ASSETS.md · type → Fraunces &amp; Space Grotesk · motion → GSAP</span>
+      <span class="cf-end">expedition 02 · antarctica</span>
+    </div>
+  </footer>
+
+</main>
+
+<script src="../vendor/gsap.min.js"></script>
+<script src="../vendor/ScrollTrigger.min.js"></script>
+<script src="../vendor/SplitText.min.js"></script>
+<script src="../vendor/lenis.min.js"></script>
+<script src="../js/location.js"></script>
+</body>
+</html>

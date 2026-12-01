@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MOUNTAIN — WILDER ATLAS · expedition 05</title>
+<meta name="description" content="MOUNTAIN — the sky starts somewhere around here. WILDER ATLAS, expedition 05 of 06.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⛰</text></svg>">
+<link rel="stylesheet" href="../css/location.css">
+<noscript>
+  <style>
+    .preloader{ display:none !important; }
+    [data-reveal]{ opacity:1 !important; transform:none !important; }
+  </style>
+</noscript>
+</head>
+<body data-theme="mountain" data-fx="mist" data-fx2="mist">
+
+<!-- ══════════════════ PRELOADER ══════════════════ -->
+<div class="preloader" id="preloader">
+  <canvas id="loader-starfield"></canvas>
+  <div class="loader-slot">
+    <div class="loader-word" aria-hidden="true">MOUNTAIN</div>
+    <div class="loader-bar"><span id="loader-fill"></span></div>
+    <div class="loader-meta">
+      <span id="loader-pct">00</span>
+      <span id="loader-count">expedition 05 — 27.9881° N</span>
+    </div>
+  </div>
+</div>
+
+<!-- ══════════════════ CURSOR + VIGNETTE ══════════════════ -->
+<div class="cursor-dot" id="cursorDot"></div>
+<div class="cursor-ring" id="cursorRing"></div>
+<div class="vignette"></div>
+
+<!-- ══════════════════ 00 · HERO ══════════════════ -->
+<header class="loc-hero panel" id="top">
+  <div class="hero-media">
+    <img class="hero-img" src="../assets/mtn-01-hero.jpg" alt="A climber walking a snowy golden ridge at sunrise">
+    <div class="hero-tint"></div>
+  </div>
+  <canvas id="heroFx" class="fx-canvas" aria-hidden="true"></canvas>
+
+  <div class="lochead mono">
+    <a href="../index.html" data-atlas><span class="lh-arrow">←</span> the atlas</a>
+    <span>expedition <span class="lh-idx">05</span> / 06</span>
+  </div>
+
+  <div class="hero-inner">
+    <p class="hero-eyebrow mono" data-reveal>wilder atlas · 27.9881° N, 86.9250° E — the Khumbu, Nepal</p>
+    <h1 class="hero-title" style="--n:8" aria-label="MOUNTAIN">
+      <span class="hero-line"><span class="w">M</span><span class="w">O</span><span class="w">U</span><span class="w">N</span><span class="w">T</span><span class="w">A</span><span class="w">I</span><span class="w">N</span></span>
+    </h1>
+    <p class="hero-sub">
+      <span class="hero-sub-line"><span>The sky starts somewhere around here.</span></span>
+      <span class="hero-sub-line"><span>Air runs out politely,</span></span>
+      <span class="hero-sub-line"><span>one breath at a time.</span></span>
+    </p>
+    <a class="btn-hero magnetic" href="#notes" data-cursor="up">
+      <span class="btn-fill"></span>
+      <span class="btn-txt">begin the ascent</span>
+      <span class="btn-arrow">↓</span>
+    </a>
+  </div>
+
+  <div class="hero-foot mono">
+    <span>scroll to move&nbsp;&nbsp;<span class="hf-key">↓</span></span>
+    <span class="hf-latlong">27.9881° N &nbsp;·&nbsp; 86.9250° E — the dead-high point</span>
+    <span id="heroClock">--:--:-- local</span>
+  </div>
+  <div class="hero-fade" aria-hidden="true"></div>
+</header>
+
+<main>
+
+  <!-- ══════════════════ 01 · FIELD NOTES ══════════════════ -->
+  <section class="loc-notes panel" id="notes" data-surface="paper">
+    <div class="loc-bg" aria-hidden="true">THIN&nbsp;AIR</div>
+
+    <div class="loc-copy">
+      <p class="mono kicker" data-reveal>01 — field notes</p>
+      <h2 class="loc-title" data-split>Stone that is still moving.</h2>
+      <p class="loc-body" data-reveal>About fifty million years ago India sailed into Asia and the crust, with nowhere to go, went up. The Himalaya are still being paid out: Everest gains roughly four millimetres a year, while weather tries to take it back at the summit, one storm at a time.</p>
+      <p class="loc-body em" data-reveal>Mountains are not permanent. They are arguments between uplift and erosion, and the score is always close.</p>
+    </div>
+
+    <div class="loc-polaroid">
+      <figure class="polaroid" data-cursor="5,100 m">
+        <div class="polaroid-img"><img src="../assets/12-hiker-ridge.jpg" alt="Two small figures resting on a vast ridge at sunset"></div>
+        <figcaption class="mono">fig. 05 — lunch break, somewhere enormous</figcaption>
+      </figure>
+    </div>
+
+    <div class="loc-fact mono" data-reveal>
+      <span class="fact-num"><span data-count-to="8848.86" data-decimals="2">0</span> m</span>
+      <span class="fact-label">Everest's official height — the 2020 joint survey, rock head to snow cap</span>
+    </div>
+  </section>
+
+  <!-- ══════════════════ 02 · GALLERY ══════════════════ -->
+  <section class="loc-wander" id="gallery">
+    <div class="wander-pin">
+      <div class="wander-head">
+        <p class="mono kicker" data-reveal>02 — the gallery</p>
+        <h2 class="wander-title" data-split>Four studies in vertical relief.</h2>
+        <p class="wander-hint mono" data-reveal>keep scrolling — the trail bends sideways&nbsp;<span class="hf-key">→</span></p>
+      </div>
+
+      <div class="wander-track" id="wanderTrack">
+        <figure class="wander-card" data-cursor="view">
+          <div class="wander-img"><img src="../assets/10-peak-lenticular.jpg" alt="A moody summit wrapped in a swirling lenticular cloud" data-speed-x="-0.06"></div>
+          <figcaption><span class="wc-no mono">02.1</span><h3>Lenticular</h3><p>Standing waves of cloud park on summits like hats. To pilots they mean rotor turbulence; to everyone else they mean the mountain is thinking.</p><span class="wc-tag mono">45.9° N · Mont Blanc massif</span></figcaption>
+        </figure>
+
+        <figure class="wander-card" data-cursor="view">
+          <div class="wander-img"><img src="../assets/04-mirror-lake.jpg" alt="An alpenglow peak mirrored in a still dark lake" data-speed-x="0.08"></div>
+          <figcaption><span class="wc-no mono">02.2</span><h3>Stillwater</h3><p>On windless evenings the lake becomes a second sky. Ducks use it as a runway; physics uses it as a mirror.</p><span class="wc-tag mono">44.7° S · Lake Wanaka</span></figcaption>
+        </figure>
+
+        <figure class="wander-card" data-cursor="view">
+          <div class="wander-img"><img src="../assets/mtn-03-summit.jpg" alt="A climber standing on a rocky snowy summit" data-speed-x="-0.05"></div>
+          <figcaption><span class="wc-no mono">02.3</span><h3>Summit day</h3><p>Alpine starts happen at 2 a.m. so the snow is still frozen when you cross it. The mountain sets the schedule; you just sign it.</p><span class="wc-tag mono">46.5° N · Swiss Alps</span></figcaption>
+        </figure>
+
+        <figure class="wander-card is-last" data-cursor="view">
+          <div class="wander-img"><img src="../assets/mtn-02-face.jpg" alt="A climber ascending a steep snow face" data-speed-x="0.06"></div>
+          <figcaption><span class="wc-no mono">02.4</span><h3>The face</h3><p>Steep snow is a staircase that melts. You climb it while it exists and feel briefly like a guest of something geological.</p><span class="wc-tag mono">47.1° N · Silvretta</span></figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════ 03 · THE ASCENT ══════════════════ -->
+  <section class="loc-deep panel" id="deep">
+    <div class="deep-media">
+      <img class="deep-img" src="../assets/11-peak-cloudsea.jpg" alt="A sea of clouds spread below distant ridgelines" data-speed="-0.12">
+      <div class="deep-tint"></div>
+    </div>
+    <canvas id="deepFx" class="fx-canvas" aria-hidden="true"></canvas>
+
+    <div class="deep-copy">
+      <p class="mono kicker" data-reveal>03 — the ascent</p>
+      <h2 class="deep-title" data-split>Keep scrolling. You are climbing.</h2>
+      <p class="deep-body" data-reveal>Above the last village the atmosphere thins to a rumour of itself: half the sea-level air by 5,500 metres, a third at the top of Everest. The mountain is not the obstacle. The obstacle is that you are a sea-level animal renting a summit.</p>
+    </div>
+
+    <div class="deep-hud mono" aria-hidden="true">
+      <span class="hud-chip" id="hudLive" data-label="SUMMIT TEMP" data-unit="°C" data-min="-38" data-max="-21" data-step="2.6" data-round="1">SUMMIT TEMP  −27.5°C</span>
+      <span class="hud-chip">Jet stream overhead&nbsp;&nbsp;up to 120 kt</span>
+      <span class="hud-chip">Oxygen&nbsp;&nbsp;33% of sea level</span>
+    </div>
+
+    <div class="deep-meter" aria-hidden="true">
+      <span class="dm-now" id="meter" data-from="0" data-to="8849">0 m</span>
+      <span class="dm-label">altitude — base camp to the top of the world</span>
+    </div>
+    <div class="deep-fade"></div>
+  </section>
+
+  <!-- ══════════════════ 04 · SCALE ══════════════════ -->
+  <section class="loc-stats panel" id="scale" data-surface="paper">
+    <p class="mono kicker" data-reveal>04 — scale</p>
+    <h2 class="stats-title" data-split>Numbers measured from above.</h2>
+    <div class="stats-grid">
+      <div class="stat" data-reveal>
+        <span class="stat-val mono"><span data-count-to="4" data-decimals="1">0</span> mm/yr</span>
+        <span class="stat-key">Everest's growth rate — uplift still outbidding erosion, barely</span>
+      </div>
+      <div class="stat" data-reveal>
+        <span class="stat-val mono"><span data-count-to="50">0</span> My</span>
+        <span class="stat-key">since India began the collision that raised the Himalaya</span>
+      </div>
+      <div class="stat" data-reveal>
+        <span class="stat-val mono"><span data-count-to="60">0</span>%+</span>
+        <span class="stat-key">of the planet's freshwater originates in mountain snowpack and runoff</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════ MARQUEE ══════════════════ -->
+  <div class="marquee-clip" aria-hidden="true">
+  <div class="marquee">
+    <div class="marquee-track" id="marqueeTrack">
+      <span>higher&nbsp;·&nbsp;thinner&nbsp;·&nbsp;quieter&nbsp;·&nbsp;</span><span class="mi">✳</span><span class="mi">✳</span>
+      <span>higher&nbsp;·&nbsp;thinner&nbsp;·&nbsp;quieter&nbsp;·&nbsp;</span><span class="mi">✳</span><span class="mi">✳</span>
+      <span>higher&nbsp;·&nbsp;thinner&nbsp;·&nbsp;quieter&nbsp;·&nbsp;</span><span class="mi">✳</span><span class="mi">✳</span>
+    </div>
+  </div>
+  </div>
+
+  <!-- ══════════════════ 05 · COLOPHON ══════════════════ -->
+  <footer class="loc-colophon panel" id="colophon">
+    <canvas id="ctaFx" class="fx-canvas" aria-hidden="true"></canvas>
+
+    <div class="colophon-inner">
+      <p class="mono kicker light" data-reveal>05 — colophon</p>
+      <h2 class="cta-title"><span data-split>The summit was</span><br><span data-split>never the point.</span></h2>
+      <p class="cta-sub" data-reveal>Ask anyone on a ridge at sunset: the moment they remember isn't the top, it's the hour when their problems shrank to the size of their boots. Mountains sell that, and the price is only legs.</p>
+      <div class="next-links">
+        <a class="btn-hero magnetic" href="ocean.html" data-cursor="deeper">
+          <span class="btn-fill"></span>
+          <span class="btn-txt">travel onward — ocean</span>
+          <span class="btn-arrow">→</span>
+        </a>
+        <a class="btn-hero" href="../index.html" data-atlas data-cursor="all">
+          <span class="btn-fill"></span>
+          <span class="btn-txt">all expeditions</span>
+          <span class="btn-arrow">⌂</span>
+        </a>
+      </div>
+    </div>
+
+    <div class="colophon-foot mono">
+      <span>WILDER ATLAS — a field guide to the living earth</span>
+      <span>ph. placeholders → swap guide in ASSETS.md · type → Fraunces &amp; Space Grotesk · motion → GSAP</span>
+      <span class="cf-end">expedition 05 · mountain</span>
+    </div>
+  </footer>
+
+</main>
+
+<script src="../vendor/gsap.min.js"></script>
+<script src="../vendor/ScrollTrigger.min.js"></script>
+<script src="../vendor/SplitText.min.js"></script>
+<script src="../vendor/lenis.min.js"></script>
+<script src="../js/location.js"></script>
+</body>
+</html>

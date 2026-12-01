@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DESERT — WILDER ATLAS · expedition 03</title>
+<meta name="description" content="DESERT — rain visits once a year, if that. Everything alive here has turned scarcity into style. WILDER ATLAS, expedition 03 of 06.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🏜</text></svg>">
+<link rel="stylesheet" href="../css/location.css">
+<noscript>
+  <style>
+    .preloader{ display:none !important; }
+    [data-reveal]{ opacity:1 !important; transform:none !important; }
+  </style>
+</noscript>
+</head>
+<body data-theme="desert" data-fx="sand" data-fx2="sand">
+
+<!-- ══════════════════ PRELOADER ══════════════════ -->
+<div class="preloader" id="preloader">
+  <canvas id="loader-starfield"></canvas>
+  <div class="loader-slot">
+    <div class="loader-word" aria-hidden="true">DESERT</div>
+    <div class="loader-bar"><span id="loader-fill"></span></div>
+    <div class="loader-meta">
+      <span id="loader-pct">00</span>
+      <span id="loader-count">expedition 03 — 38.2000° N</span>
+    </div>
+  </div>
+</div>
+
+<!-- ══════════════════ CURSOR + VIGNETTE ══════════════════ -->
+<div class="cursor-dot" id="cursorDot"></div>
+<div class="cursor-ring" id="cursorRing"></div>
+<div class="vignette"></div>
+
+<!-- ══════════════════ 00 · HERO ══════════════════ -->
+<header class="loc-hero panel" id="top">
+  <div class="hero-media">
+    <img class="hero-img" src="../assets/desert-01-hero.jpg" alt="Towering rock spires rising from an arid canyon valley">
+    <div class="hero-tint"></div>
+  </div>
+  <canvas id="heroFx" class="fx-canvas" aria-hidden="true"></canvas>
+
+  <div class="lochead mono">
+    <a href="../index.html" data-atlas><span class="lh-arrow">←</span> the atlas</a>
+    <span>expedition <span class="lh-idx">03</span> / 06</span>
+  </div>
+
+  <div class="hero-inner">
+    <p class="hero-eyebrow mono" data-reveal>wilder atlas · 38.2000° N, 109.9000° W — canyon country</p>
+    <h1 class="hero-title" style="--n:6" aria-label="DESERT">
+      <span class="hero-line"><span class="w">D</span><span class="w">E</span><span class="w">S</span><span class="w">E</span><span class="w">R</span><span class="w">T</span></span>
+    </h1>
+    <p class="hero-sub">
+      <span class="hero-sub-line"><span>Rain visits once a year, if that.</span></span>
+      <span class="hero-sub-line"><span>Everything alive out here</span></span>
+      <span class="hero-sub-line"><span>has turned scarcity into style.</span></span>
+    </p>
+    <a class="btn-hero magnetic" href="#notes" data-cursor="shade">
+      <span class="btn-fill"></span>
+      <span class="btn-txt">find water</span>
+      <span class="btn-arrow">↓</span>
+    </a>
+  </div>
+
+  <div class="hero-foot mono">
+    <span>scroll to move&nbsp;&nbsp;<span class="hf-key">↓</span></span>
+    <span class="hf-latlong">38.2000° N &nbsp;·&nbsp; 109.9000° W — the Colorado plateau</span>
+    <span id="heroClock">--:--:-- local</span>
+  </div>
+  <div class="hero-fade" aria-hidden="true"></div>
+</header>
+
+<main>
+
+  <!-- ══════════════════ 01 · FIELD NOTES ══════════════════ -->
+  <section class="loc-notes panel" id="notes" data-surface="paper">
+    <div class="loc-bg" aria-hidden="true">DRY&nbsp;COUNTRY</div>
+
+    <div class="loc-copy">
+      <p class="mono kicker" data-reveal>01 — field notes</p>
+      <h2 class="loc-title" data-split>Where water goes to think.</h2>
+      <p class="loc-body" data-reveal>A desert is simply a place that receives less than two hundred and fifty millimetres of rain a year — everything else is improvisation. Stone arches, singing dunes, cactus ribs that swell like accordions: all of it is water's absence, given architecture.</p>
+      <p class="loc-body em" data-reveal>The air holds no humidity, so the sun's exit is unopposed: forty degrees by afternoon, near freezing by dawn. The desert doesn't have weather so much as mood swings.</p>
+    </div>
+
+    <div class="loc-polaroid">
+      <figure class="polaroid" data-cursor="walking">
+        <div class="polaroid-img"><img src="../assets/desert-02-caravan.jpg" alt="A camel caravan walking a long desert track"></div>
+        <figcaption class="mono">fig. 03 — the oldest long-haul route, still running</figcaption>
+      </figure>
+    </div>
+
+    <div class="loc-fact mono" data-reveal>
+      <span class="fact-num">&lt;<span data-count-to="250">0</span> mm</span>
+      <span class="fact-label">annual rainfall — the entry requirement for the club</span>
+    </div>
+  </section>
+
+  <!-- ══════════════════ 02 · GALLERY ══════════════════ -->
+  <section class="loc-wander" id="gallery">
+    <div class="wander-pin">
+      <div class="wander-head">
+        <p class="mono kicker" data-reveal>02 — the gallery</p>
+        <h2 class="wander-title" data-split>Stone, sand, and the patience of both.</h2>
+        <p class="wander-hint mono" data-reveal>keep scrolling — the trail bends sideways&nbsp;<span class="hf-key">→</span></p>
+      </div>
+
+      <div class="wander-track" id="wanderTrack">
+        <figure class="wander-card" data-cursor="view">
+          <div class="wander-img"><img src="../assets/03-dunes.jpg" alt="A lone dune peak in golden light" data-speed-x="-0.06"></div>
+          <figcaption><span class="wc-no mono">02.1</span><h3>Erg</h3><p>Slide down the wrong dune and the sand sings at a hundred decibels — grains of the same size applauding themselves.</p><span class="wc-tag mono">31.1° N · Erg Chebbi</span></figcaption>
+        </figure>
+
+        <figure class="wander-card" data-cursor="view">
+          <div class="wander-img"><img src="../assets/desert-03-stripes.jpg" alt="Red and white layered canyon walls" data-speed-x="0.08"></div>
+          <figcaption><span class="wc-no mono">02.2</span><h3>Stripes</h3><p>Every band is a climate report: red for humid epochs, white for dry ones. The wall is a library that shelved itself.</p><span class="wc-tag mono">36.9° N · Coyote Buttes</span></figcaption>
+        </figure>
+
+        <figure class="wander-card" data-cursor="view">
+          <div class="wander-img"><img src="../assets/desert-04-slot.jpg" alt="A narrow sandstone slot canyon" data-speed-x="-0.05"></div>
+          <figcaption><span class="wc-no mono">02.3</span><h3>Slot</h3><p>Flash floods carved these corridors, and flash floods still own them. Never enter one under a cloudy sky upstream.</p><span class="wc-tag mono">37.4° N · Paria canyon</span></figcaption>
+        </figure>
+
+        <figure class="wander-card is-last" data-cursor="view">
+          <div class="wander-img"><img src="../assets/desert-05-dunes.jpg" alt="A camel caravan crossing golden dunes at sunset" data-speed-x="0.06"></div>
+          <figcaption><span class="wc-no mono">02.4</span><h3>Caravan</h3><p>For a thousand years the only engine across the erg was a camel's metabolism. Some technology is simply finished.</p><span class="wc-tag mono">24.2° N · Draa Valley</span></figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════ 03 · THE DRY ══════════════════ -->
+  <section class="loc-deep panel" id="deep">
+    <div class="deep-media">
+      <img class="deep-img" src="../assets/desert-06-vista.jpg" alt="A wide canyon vista under scattered clouds" data-speed="-0.12">
+      <div class="deep-tint"></div>
+    </div>
+    <canvas id="deepFx" class="fx-canvas" aria-hidden="true"></canvas>
+
+    <div class="deep-copy">
+      <p class="mono kicker" data-reveal>03 — the dry</p>
+      <h2 class="deep-title" data-split>Keep scrolling. The map is drying.</h2>
+      <p class="deep-body" data-reveal>Deserts are not static — they breathe at geological speed. The Sahara greened and emptied on a twenty-thousand-year timer set by Earth's tilt, and drylands now cover roughly two fifths of the land surface. The border of the arid is the slowest frontier on the planet, and it moves.</p>
+    </div>
+
+    <div class="deep-hud mono" aria-hidden="true">
+      <span class="hud-chip" id="hudLive" data-label="SURFACE TEMP" data-unit="°C" data-min="34" data-max="49" data-step="2.4" data-round="1">SURFACE TEMP  41.0°C</span>
+      <span class="hud-chip">Rel. humidity&nbsp;&nbsp;~4%</span>
+      <span class="hud-chip">Night swing&nbsp;&nbsp;−25°C</span>
+    </div>
+
+    <div class="deep-meter" aria-hidden="true">
+      <span class="dm-now" id="meter" data-from="250" data-to="0">250 mm</span>
+      <span class="dm-label">annual rainfall — heading for zero</span>
+    </div>
+    <div class="deep-fade"></div>
+  </section>
+
+  <!-- ══════════════════ 04 · SCALE ══════════════════ -->
+  <section class="loc-stats panel" id="scale" data-surface="paper">
+    <p class="mono kicker" data-reveal>04 — scale</p>
+    <h2 class="stats-title" data-split>Numbers that run on sunlight.</h2>
+    <div class="stats-grid">
+      <div class="stat" data-reveal>
+        <span class="stat-val mono"><span data-count-to="9.2" data-decimals="1">0</span> M km²</span>
+        <span class="stat-key">the Sahara alone — nearly the size of the United States</span>
+      </div>
+      <div class="stat" data-reveal>
+        <span class="stat-val mono"><span data-count-to="41">0</span>%</span>
+        <span class="stat-key">of Earth's land surface is desert or dryland</span>
+      </div>
+      <div class="stat" data-reveal>
+        <span class="stat-val mono"><span data-count-to="75">0</span> yrs</span>
+        <span class="stat-key">before a saguaro cactus grows its first arm — patience as a body plan</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════ MARQUEE ══════════════════ -->
+  <div class="marquee-clip" aria-hidden="true">
+  <div class="marquee">
+    <div class="marquee-track" id="marqueeTrack">
+      <span>sand&nbsp;gets&nbsp;everywhere&nbsp;·&nbsp;</span><span class="mi">✳</span><span class="mi">✳</span>
+      <span>sand&nbsp;gets&nbsp;everywhere&nbsp;·&nbsp;</span><span class="mi">✳</span><span class="mi">✳</span>
+      <span>sand&nbsp;gets&nbsp;everywhere&nbsp;·&nbsp;</span><span class="mi">✳</span><span class="mi">✳</span>
+    </div>
+  </div>
+  </div>
+
+  <!-- ══════════════════ 05 · COLOPHON ══════════════════ -->
+  <footer class="loc-colophon panel" id="colophon">
+    <canvas id="ctaFx" class="fx-canvas" aria-hidden="true"></canvas>
+
+    <div class="colophon-inner">
+      <p class="mono kicker light" data-reveal>05 — colophon</p>
+      <h2 class="cta-title"><span data-split>The desert asks</span><br><span data-split>one question.</span></h2>
+      <p class="cta-sub" data-reveal>How much do you actually need? Every resident here answered long ago: water in the morning, shade at noon, and no appointments at all. Travel light. The dunes will rearrange the scenery overnight either way.</p>
+      <div class="next-links">
+        <a class="btn-hero magnetic" href="forest.html" data-cursor="greener">
+          <span class="btn-fill"></span>
+          <span class="btn-txt">travel onward — forest</span>
+          <span class="btn-arrow">→</span>
+        </a>
+        <a class="btn-hero" href="../index.html" data-atlas data-cursor="all">
+          <span class="btn-fill"></span>
+          <span class="btn-txt">all expeditions</span>
+          <span class="btn-arrow">⌂</span>
+        </a>
+      </div>
+    </div>
+
+    <div class="colophon-foot mono">
+      <span>WILDER ATLAS — a field guide to the living earth</span>
+      <span>ph. placeholders → swap guide in ASSETS.md · type → Fraunces &amp; Space Grotesk · motion → GSAP</span>
+      <span class="cf-end">expedition 03 · desert</span>
+    </div>
+  </footer>
+
+</main>
+
+<script src="../vendor/gsap.min.js"></script>
+<script src="../vendor/ScrollTrigger.min.js"></script>
+<script src="../vendor/SplitText.min.js"></script>
+<script src="../vendor/lenis.min.js"></script>
+<script src="../js/location.js"></script>
+</body>
+</html>

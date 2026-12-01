@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FOREST — WILDER ATLAS · expedition 04</title>
+<meta name="description" content="FOREST — the trees are older than language. WILDER ATLAS, expedition 04 of 06.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🌲</text></svg>">
+<link rel="stylesheet" href="../css/location.css">
+<noscript>
+  <style>
+    .preloader{ display:none !important; }
+    [data-reveal]{ opacity:1 !important; transform:none !important; }
+  </style>
+</noscript>
+</head>
+<body data-theme="forest" data-fx="pollen" data-fx2="fireflies">
+
+<!-- ══════════════════ PRELOADER ══════════════════ -->
+<div class="preloader" id="preloader">
+  <canvas id="loader-starfield"></canvas>
+  <div class="loader-slot">
+    <div class="loader-word" aria-hidden="true">FOREST</div>
+    <div class="loader-bar"><span id="loader-fill"></span></div>
+    <div class="loader-meta">
+      <span id="loader-pct">00</span>
+      <span id="loader-count">expedition 04 — 60.3867° N</span>
+    </div>
+  </div>
+</div>
+
+<!-- ══════════════════ CURSOR + VIGNETTE ══════════════════ -->
+<div class="cursor-dot" id="cursorDot"></div>
+<div class="cursor-ring" id="cursorRing"></div>
+<div class="vignette"></div>
+
+<!-- ══════════════════ 00 · HERO ══════════════════ -->
+<header class="loc-hero panel" id="top">
+  <div class="hero-media">
+    <img class="hero-img" src="../assets/00-hero-forest-mist.jpg" alt="Fog drifting over an endless dark pine forest at dawn">
+    <div class="hero-tint"></div>
+  </div>
+  <canvas id="heroFx" class="fx-canvas" aria-hidden="true"></canvas>
+
+  <div class="lochead mono">
+    <a href="../index.html" data-atlas><span class="lh-arrow">←</span> the atlas</a>
+    <span>expedition <span class="lh-idx">04</span> / 06</span>
+  </div>
+
+  <div class="hero-inner">
+    <p class="hero-eyebrow mono" data-reveal>wilder atlas · 60.3867° N, 5.3221° E — above the Hardanger fjord</p>
+    <h1 class="hero-title" style="--n:6" aria-label="FOREST">
+      <span class="hero-line"><span class="w">F</span><span class="w">O</span><span class="w">R</span><span class="w">E</span><span class="w">S</span><span class="w">T</span></span>
+    </h1>
+    <p class="hero-sub">
+      <span class="hero-sub-line"><span>The trees are older than language.</span></span>
+      <span class="hero-sub-line"><span>Walk in slowly — the light falls in columns</span></span>
+      <span class="hero-sub-line"><span>the way it does in cathedrals.</span></span>
+    </p>
+    <a class="btn-hero magnetic" href="#notes" data-cursor="inside">
+      <span class="btn-fill"></span>
+      <span class="btn-txt">step under the canopy</span>
+      <span class="btn-arrow">↓</span>
+    </a>
+  </div>
+
+  <div class="hero-foot mono">
+    <span>scroll to move&nbsp;&nbsp;<span class="hf-key">↓</span></span>
+    <span class="hf-latlong">60.3867° N &nbsp;·&nbsp; 5.3221° E — fog country</span>
+    <span id="heroClock">--:--:-- local</span>
+  </div>
+  <div class="hero-fade" aria-hidden="true"></div>
+</header>
+
+<main>
+
+  <!-- ══════════════════ 01 · FIELD NOTES ══════════════════ -->
+  <section class="loc-notes panel" id="notes" data-surface="paper">
+    <div class="loc-bg" aria-hidden="true">THE&nbsp;CANOPY</div>
+
+    <div class="loc-copy">
+      <p class="mono kicker" data-reveal>01 — field notes</p>
+      <h2 class="loc-title" data-split>The oldest infrastructure on Earth.</h2>
+      <p class="loc-body" data-reveal>Forests cover about a third of the land and hold most of its life. Under the floor, roots trade sugar for minerals through fungal threads so fine and so vast they've been called a wood wide web — a market older than any animal, still running on handshake deals.</p>
+      <p class="loc-body em" data-reveal>A mature oak moves hundreds of litres of water a day from soil to sky, quietly, using nothing but sunlight and patience.</p>
+    </div>
+
+    <div class="loc-polaroid">
+      <figure class="polaroid" data-cursor="1996">
+        <div class="polaroid-img"><img src="../assets/01-lone-tree-fog.jpg" alt="A single tree standing alone in deep fog"></div>
+        <figcaption class="mono">fig. 04 — still standing, somewhere in the fog</figcaption>
+      </figure>
+    </div>
+
+    <div class="loc-fact mono" data-reveal>
+      <span class="fact-num"><span data-count-to="3.04" data-decimals="2">0.00</span> T</span>
+      <span class="fact-label">trees standing right now — roughly 400 for every person alive</span>
+    </div>
+  </section>
+
+  <!-- ══════════════════ 02 · GALLERY ══════════════════ -->
+  <section class="loc-wander" id="gallery">
+    <div class="wander-pin">
+      <div class="wander-head">
+        <p class="mono kicker" data-reveal>02 — the gallery</p>
+        <h2 class="wander-title" data-split>Four rooms of the green estate.</h2>
+        <p class="wander-hint mono" data-reveal>keep scrolling — the trail bends sideways&nbsp;<span class="hf-key">→</span></p>
+      </div>
+
+      <div class="wander-track" id="wanderTrack">
+        <figure class="wander-card" data-cursor="view">
+          <div class="wander-img"><img src="../assets/02-godrays-forest.jpg" alt="Sunbeams cutting through a dark misty pine forest" data-speed-x="-0.06"></div>
+          <figcaption><span class="wc-no mono">02.1</span><h3>Columns</h3><p>Humans build naves like this on purpose, for the acoustics of awe. The forest arrived at the same architecture by simply refusing to drop its roof.</p><span class="wc-tag mono">47.6° N · Hoh rainforest</span></figcaption>
+        </figure>
+
+        <figure class="wander-card" data-cursor="view">
+          <div class="wander-img"><img src="../assets/05-moss-macro.jpg" alt="A curled fern fiddlehead among dewy moss" data-speed-x="0.08"></div>
+          <figcaption><span class="wc-no mono">02.2</span><h3>Understory</h3><p>At boot-scale the floor is a rainforest of centimetres. A fiddlehead unwinds like a speaker cable; everything is patient to the point of rudeness.</p><span class="wc-tag mono">44.3° N · Olympic</span></figcaption>
+        </figure>
+
+        <figure class="wander-card" data-cursor="view">
+          <div class="wander-img"><img src="../assets/06-waterfall.jpg" alt="A silky waterfall falling like blue cloth over dark rock" data-speed-x="-0.05"></div>
+          <figcaption><span class="wc-no mono">02.3</span><h3>Veil</h3><p>The river spent ten thousand years asking the rock politely to move. The rock finally agreed. This is what winning slowly looks like.</p><span class="wc-tag mono">63.5° N · Seljalands</span></figcaption>
+        </figure>
+
+        <figure class="wander-card is-last" data-cursor="view">
+          <div class="wander-img"><img src="../assets/forest-01-logs.jpg" alt="A foggy forest of fallen logs and standing snags" data-speed-x="0.06"></div>
+          <figcaption><span class="wc-no mono">02.4</span><h3>Nurse logs</h3><p>A dead tree spends its afterlife as a raised bed. Seedlings queue along the trunk where the soil is rich and the competition is gone.</p><span class="wc-tag mono">48.4° N · Carmanah</span></figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════ 03 · THE SHADE ══════════════════ -->
+  <section class="loc-deep panel" id="deep">
+    <div class="deep-media">
+      <img class="deep-img" src="../assets/13-fireflies.jpg" alt="Fireflies drifting in a dark evening forest" data-speed="-0.12">
+      <div class="deep-tint"></div>
+    </div>
+    <canvas id="deepFx" class="fx-canvas" aria-hidden="true"></canvas>
+
+    <div class="deep-copy">
+      <p class="mono kicker" data-reveal>03 — the shade</p>
+      <h2 class="deep-title" data-split>Keep scrolling. The light is giving up.</h2>
+      <p class="deep-body" data-reveal>Only a sliver of noon ever reaches the ground; the canopy spends the rest. In the leftover green dark, humidity parks at saturation and things make their own light. After dusk the forest changes shifts entirely — night shift staff include owls, fungi, and chemistry.</p>
+    </div>
+
+    <div class="deep-hud mono" aria-hidden="true">
+      <span class="hud-chip" id="hudLive" data-label="HUMIDITY" data-unit="%" data-min="90" data-max="99" data-step=".9" data-round="0">HUMIDITY  96%</span>
+      <span class="hud-chip">Canopy height&nbsp;&nbsp;40 m</span>
+      <span class="hud-chip">O₂ production&nbsp;&nbsp;on</span>
+    </div>
+
+    <div class="deep-meter" aria-hidden="true">
+      <span class="dm-now" id="meter" data-from="100" data-to="2">100%</span>
+      <span class="dm-label">canopy light, fading under the green</span>
+    </div>
+    <div class="deep-fade"></div>
+  </section>
+
+  <!-- ══════════════════ 04 · SCALE ══════════════════ -->
+  <section class="loc-stats panel" id="scale" data-surface="paper">
+    <p class="mono kicker" data-reveal>04 — scale</p>
+    <h2 class="stats-title" data-split>Numbers that grow quietly.</h2>
+    <div class="stats-grid">
+      <div class="stat" data-reveal>
+        <span class="stat-val mono"><span data-count-to="31">0</span>%</span>
+        <span class="stat-key">of Earth's land surface is forest — and shrinking slower than feared, for once</span>
+      </div>
+      <div class="stat" data-reveal>
+        <span class="stat-val mono"><span data-count-to="80">0</span>%</span>
+        <span class="stat-key">of land-dwelling species live in forests, on a fraction of the ground</span>
+      </div>
+      <div class="stat" data-reveal>
+        <span class="stat-val mono"><span data-count-to="400">0</span> L</span>
+        <span class="stat-key">of water a big oak can lift to its crown on a hot day, silently</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════ MARQUEE ══════════════════ -->
+  <div class="marquee-clip" aria-hidden="true">
+  <div class="marquee">
+    <div class="marquee-track" id="marqueeTrack">
+      <span>under&nbsp;the&nbsp;canopy&nbsp;·&nbsp;</span><span class="mi">✳</span><span class="mi">✳</span>
+      <span>under&nbsp;the&nbsp;canopy&nbsp;·&nbsp;</span><span class="mi">✳</span><span class="mi">✳</span>
+      <span>under&nbsp;the&nbsp;canopy&nbsp;·&nbsp;</span><span class="mi">✳</span><span class="mi">✳</span>
+    </div>
+  </div>
+  </div>
+
+  <!-- ══════════════════ 05 · COLOPHON ══════════════════ -->
+  <footer class="loc-colophon panel" id="colophon">
+    <canvas id="ctaFx" class="fx-canvas" aria-hidden="true"></canvas>
+
+    <div class="colophon-inner">
+      <p class="mono kicker light" data-reveal>05 — colophon</p>
+      <h2 class="cta-title"><span data-split>The forest remembers</span><br><span data-split>you were here.</span></h2>
+      <p class="cta-sub" data-reveal>Walk any trail twice and the second walk is a different forest — light moved, something fruited, something fell. Ten minutes under real canopy lowers your pulse measurably. The exhibit is interactive; it just moves at its own speed.</p>
+      <div class="next-links">
+        <a class="btn-hero magnetic" href="mountain.html" data-cursor="higher">
+          <span class="btn-fill"></span>
+          <span class="btn-txt">travel onward — mountain</span>
+          <span class="btn-arrow">→</span>
+        </a>
+        <a class="btn-hero" href="../index.html" data-atlas data-cursor="all">
+          <span class="btn-fill"></span>
+          <span class="btn-txt">all expeditions</span>
+          <span class="btn-arrow">⌂</span>
+        </a>
+      </div>
+    </div>
+
+    <div class="colophon-foot mono">
+      <span>WILDER ATLAS — a field guide to the living earth</span>
+      <span>ph. placeholders → swap guide in ASSETS.md · type → Fraunces &amp; Space Grotesk · motion → GSAP</span>
+      <span class="cf-end">expedition 04 · forest</span>
+    </div>
+  </footer>
+
+</main>
+
+<script src="../vendor/gsap.min.js"></script>
+<script src="../vendor/ScrollTrigger.min.js"></script>
+<script src="../vendor/SplitText.min.js"></script>
+<script src="../vendor/lenis.min.js"></script>
+<script src="../js/location.js"></script>
+</body>
+</html>

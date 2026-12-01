@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>OCEAN — WILDER ATLAS · expedition 06</title>
+<meta name="description" content="OCEAN — everything above the surface is a rumour. WILDER ATLAS, expedition 06 of 06.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🌊</text></svg>">
+<link rel="stylesheet" href="../css/location.css">
+<noscript>
+  <style>
+    .preloader{ display:none !important; }
+    [data-reveal]{ opacity:1 !important; transform:none !important; }
+  </style>
+</noscript>
+</head>
+<body data-theme="ocean" data-fx="bubbles" data-fx2="bubbles">
+
+<!-- ══════════════════ PRELOADER ══════════════════ -->
+<div class="preloader" id="preloader">
+  <canvas id="loader-starfield"></canvas>
+  <div class="loader-slot">
+    <div class="loader-word" aria-hidden="true">OCEAN</div>
+    <div class="loader-bar"><span id="loader-fill"></span></div>
+    <div class="loader-meta">
+      <span id="loader-pct">00</span>
+      <span id="loader-count">expedition 06 — 11.3493° N</span>
+    </div>
+  </div>
+</div>
+
+<!-- ══════════════════ CURSOR + VIGNETTE ══════════════════ -->
+<div class="cursor-dot" id="cursorDot"></div>
+<div class="cursor-ring" id="cursorRing"></div>
+<div class="vignette"></div>
+
+<!-- ══════════════════ 00 · HERO ══════════════════ -->
+<header class="loc-hero panel" id="top">
+  <div class="hero-media">
+    <img class="hero-img" src="../assets/ocean-01-hero.jpg" alt="A tiny kayaker dwarfed at the base of a giant wave">
+    <div class="hero-tint"></div>
+  </div>
+  <canvas id="heroFx" class="fx-canvas" aria-hidden="true"></canvas>
+
+  <div class="lochead mono">
+    <a href="../index.html" data-atlas><span class="lh-arrow">←</span> the atlas</a>
+    <span>expedition <span class="lh-idx">06</span> / 06</span>
+  </div>
+
+  <div class="hero-inner">
+    <p class="hero-eyebrow mono" data-reveal>wilder atlas · 11.3493° N, 142.2000° E — the Challenger Deep</p>
+    <h1 class="hero-title" style="--n:5" aria-label="OCEAN">
+      <span class="hero-line"><span class="w">O</span><span class="w">C</span><span class="w">E</span><span class="w">A</span><span class="w">N</span></span>
+    </h1>
+    <p class="hero-sub">
+      <span class="hero-sub-line"><span>Everything above this line is a rumour.</span></span>
+      <span class="hero-sub-line"><span>The surface is a ceiling.</span></span>
+      <span class="hero-sub-line"><span>Light gives up by degrees.</span></span>
+    </p>
+    <a class="btn-hero magnetic" href="#notes" data-cursor="under">
+      <span class="btn-fill"></span>
+      <span class="btn-txt">start the descent</span>
+      <span class="btn-arrow">↓</span>
+    </a>
+  </div>
+
+  <div class="hero-foot mono">
+    <span>scroll to move&nbsp;&nbsp;<span class="hf-key">↓</span></span>
+    <span class="hf-latlong">11.3493° N &nbsp;·&nbsp; 142.2000° E — the deepest place on Earth</span>
+    <span id="heroClock">--:--:-- local</span>
+  </div>
+  <div class="hero-fade" aria-hidden="true"></div>
+</header>
+
+<main>
+
+  <!-- ══════════════════ 01 · FIELD NOTES ══════════════════ -->
+  <section class="loc-notes panel" id="notes" data-surface="paper">
+    <div class="loc-bg" aria-hidden="true">THE&nbsp;DEEP</div>
+
+    <div class="loc-copy">
+      <p class="mono kicker" data-reveal>01 — field notes</p>
+      <h2 class="loc-title" data-split>This is the planet. The rest is appendix.</h2>
+      <p class="loc-body" data-reveal>Seventy-one percent of the surface is ocean, and it holds ninety-seven percent of the water. The maps you grew up with got the emphasis exactly backwards: the land is a scattering of islands interrupting one connected sea.</p>
+      <p class="loc-body em" data-reveal>Most of it has never been seen by anyone. We have better maps of the far side of the Moon than of our own seafloor.</p>
+    </div>
+
+    <div class="loc-polaroid">
+      <figure class="polaroid" data-cursor="breach">
+        <div class="polaroid-img"><img src="../assets/ocean-02-whale.jpg" alt="A humpback whale breaching near snowy mountains"></div>
+        <figcaption class="mono">fig. 06 — a local, saying hello the only way it can</figcaption>
+      </figure>
+    </div>
+
+    <div class="loc-fact mono" data-reveal>
+      <span class="fact-num"><span data-count-to="10935">0</span> m</span>
+      <span class="fact-label">the Challenger Deep — Everest would drown with two kilometres to spare</span>
+    </div>
+  </section>
+
+  <!-- ══════════════════ 02 · GALLERY ══════════════════ -->
+  <section class="loc-wander" id="gallery">
+    <div class="wander-pin">
+      <div class="wander-head">
+        <p class="mono kicker" data-reveal>02 — the gallery</p>
+        <h2 class="wander-title" data-split>Four views of the same water.</h2>
+        <p class="wander-hint mono" data-reveal>keep scrolling — the trail bends sideways&nbsp;<span class="hf-key">→</span></p>
+      </div>
+
+      <div class="wander-track" id="wanderTrack">
+        <figure class="wander-card" data-cursor="view">
+          <div class="wander-img"><img src="../assets/ocean-03-barrel.jpg" alt="A surfer inside a barreling blue wave" data-speed-x="-0.06"></div>
+          <figcaption><span class="wc-no mono">02.1</span><h3>Barrel</h3><p>The wave folds and, for a second, you are standing inside moving glass. Surfers spend whole lives trying to buy that second back.</p><span class="wc-tag mono">9.1° S · Teahupoʻo</span></figcaption>
+        </figure>
+
+        <figure class="wander-card" data-cursor="view">
+          <div class="wander-img"><img src="../assets/ocean-04-rays.jpg" alt="Sunlight rays fanning through blue water" data-speed-x="0.08"></div>
+          <figcaption><span class="wc-no mono">02.2</span><h3>Rays</h3><p>Light bends entering water, and the water returns the favour by taking it back, colour by colour. Red is first to surrender; blue holds on all the way down.</p><span class="wc-tag mono">05.0° N · open Pacific</span></figcaption>
+        </figure>
+
+        <figure class="wander-card" data-cursor="view">
+          <div class="wander-img"><img src="../assets/ocean-05-baitball.jpg" alt="A diver swimming beside a swirling sphere of bait fish" data-speed-x="-0.05"></div>
+          <figcaption><span class="wc-no mono">02.3</span><h3>Bait ball</h3><p>Ten thousand small fish make one decision at a time, and the decision is a sculpture. Predorsal maths: no leader, no plan, perfect shape.</p><span class="wc-tag mono">27.1° S · Aliwal Shoal</span></figcaption>
+        </figure>
+
+        <figure class="wander-card is-last" data-cursor="view">
+          <div class="wander-img"><img src="../assets/ocean-06-breach.jpg" alt="A humpback whale breaching the grey ocean surface" data-speed-x="0.06"></div>
+          <figcaption><span class="wc-no mono">02.4</span><h3>Breach</h3><p>A thirty-tonne animal clears the water on muscle alone, for reasons science politely lists as unknown. It slaps back down like applause.</p><span class="wc-tag mono">64.1° N · Skjálfandi</span></figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════ 03 · THE DESCENT ══════════════════ -->
+  <section class="loc-deep panel" id="deep">
+    <div class="deep-media">
+      <img class="deep-img" src="../assets/09-storm-sea.jpg" alt="Dark storm waves crashing near cliffs" data-speed="-0.12">
+      <div class="deep-tint"></div>
+    </div>
+    <canvas id="deepFx" class="fx-canvas" aria-hidden="true"></canvas>
+
+    <div class="deep-copy">
+      <p class="mono kicker" data-reveal>03 — the descent</p>
+      <h2 class="deep-title" data-split>Keep scrolling. You are diving.</h2>
+      <p class="deep-body" data-reveal>Light calls it quits around a kilometre down. Past that line, everything that glows makes its own: squid do it with chemistry, jellyfish with patience, whole ecosystems with spite. The deep doesn't care that you exist, and there is something restful about that.</p>
+    </div>
+
+    <div class="deep-hud mono" aria-hidden="true">
+      <span class="hud-chip" id="hudLive" data-label="PRESSURE" data-unit=" bar" data-min="180" data-max="1100" data-step="120" data-round="0">PRESSURE  550 bar</span>
+      <span class="hud-chip">Water temp&nbsp;&nbsp;1.4°C</span>
+      <span class="hud-chip">Sunlight&nbsp;&nbsp;0%</span>
+    </div>
+
+    <div class="deep-meter" aria-hidden="true">
+      <span class="dm-now" id="meter" data-from="0" data-to="-10935">0 m</span>
+      <span class="dm-label">depth — light surrendering on the way down</span>
+    </div>
+    <div class="deep-fade"></div>
+  </section>
+
+  <!-- ══════════════════ 04 · SCALE ══════════════════ -->
+  <section class="loc-stats panel" id="scale" data-surface="paper">
+    <p class="mono kicker" data-reveal>04 — scale</p>
+    <h2 class="stats-title" data-split>Numbers with salt in them.</h2>
+    <div class="stats-grid">
+      <div class="stat" data-reveal>
+        <span class="stat-val mono"><span data-count-to="71">0</span>%</span>
+        <span class="stat-key">of this planet is ocean, and you have seen almost none of it</span>
+      </div>
+      <div class="stat" data-reveal>
+        <span class="stat-val mono"><span data-count-to="97">0</span>%</span>
+        <span class="stat-key">of all Earth's water is here — the land drinks from a rumour</span>
+      </div>
+      <div class="stat" data-reveal>
+        <span class="stat-val mono"><span data-count-to="80">0</span>%+</span>
+        <span class="stat-key">of the ocean has never been mapped, surveyed, or photographed</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════ MARQUEE ══════════════════ -->
+  <div class="marquee-clip" aria-hidden="true">
+  <div class="marquee">
+    <div class="marquee-track" id="marqueeTrack">
+      <span>keep&nbsp;descending&nbsp;·&nbsp;</span><span class="mi">✳</span><span class="mi">✳</span>
+      <span>keep&nbsp;descending&nbsp;·&nbsp;</span><span class="mi">✳</span><span class="mi">✳</span>
+      <span>keep&nbsp;descending&nbsp;·&nbsp;</span><span class="mi">✳</span><span class="mi">✳</span>
+    </div>
+  </div>
+  </div>
+
+  <!-- ══════════════════ 05 · COLOPHON ══════════════════ -->
+  <footer class="loc-colophon panel" id="colophon">
+    <canvas id="ctaFx" class="fx-canvas" aria-hidden="true"></canvas>
+
+    <div class="colophon-inner">
+      <p class="mono kicker light" data-reveal>05 — colophon</p>
+      <h2 class="cta-title"><span data-split>Come up for air</span><br><span data-split>whenever you like.</span></h2>
+      <p class="cta-sub" data-reveal>The ocean doesn't close; it just stops being visible from where you're sitting. Stand on any coast at any hour and the exhibition is on. You have completed the atlas — the loop, like the water, begins again.</p>
+      <div class="next-links">
+        <a class="btn-hero magnetic" href="northern-lights.html" data-cursor="again">
+          <span class="btn-fill"></span>
+          <span class="btn-txt">begin again — northern lights</span>
+          <span class="btn-arrow">→</span>
+        </a>
+        <a class="btn-hero" href="../index.html" data-atlas data-cursor="all">
+          <span class="btn-fill"></span>
+          <span class="btn-txt">all expeditions</span>
+          <span class="btn-arrow">⌂</span>
+        </a>
+      </div>
+    </div>
+
+    <div class="colophon-foot mono">
+      <span>WILDER ATLAS — a field guide to the living earth</span>
+      <span>ph. placeholders → swap guide in ASSETS.md · type → Fraunces &amp; Space Grotesk · motion → GSAP</span>
+      <span class="cf-end">expedition 06 · ocean — the loop closes</span>
+    </div>
+  </footer>
+
+</main>
+
+<script src="../vendor/gsap.min.js"></script>
+<script src="../vendor/ScrollTrigger.min.js"></script>
+<script src="../vendor/SplitText.min.js"></script>
+<script src="../vendor/lenis.min.js"></script>
+<script src="../js/location.js"></script>
+</body>
+</html>
