@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>WILDER ATLAS — six expeditions, one page</title>
+<meta name="description" content="WILDER ATLAS — northern lights, antarctica, deserts, forests, mountains and oceans, kept together on one simple page. An open expedition · no ticket required.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🗺</text></svg>">
+<link rel="stylesheet" href="css/hub.css">
+<noscript>
+  <style>
+    .veil{ display:none !important; }
+    .dest-name, .dest-meta{ opacity:1 !important; transform:none !important; }
+  </style>
+</noscript>
+</head>
+<body>
+
+<!-- ══════════════════ STARFIELD BACKDROP ══════════════════ -->
+<canvas id="hubStars" aria-hidden="true"></canvas>
+
+<!-- ══════════════════ PORTAL — pick an expedition ══════════════════ -->
+<div class="portal" id="portal">
+
+  <header class="hub-top mono">
+    <span class="ht-brand">WILDER&nbsp;ATLAS</span>
+    <span class="ht-sub">an atlas of the living earth · est. 4.54 <span class="ht-unit">bya</span></span>
+  </header>
+
+  <section class="hub-hero">
+    <p class="hub-eyebrow mono" data-portal-reveal>an open expedition &middot; no ticket required</p>
+    <h1 class="hub-title" aria-label="WILDER ATLAS">
+      <span class="ht-line">WILDER</span>
+      <span class="ht-line ht-outline">ATLAS</span>
+    </h1>
+    <p class="hub-sub">
+      <span class="hs-line"><span>Six expeditions. One page. Zero tickets.</span></span>
+      <span class="hs-line"><span>Pick a heading — everything opens inside this page.</span></span>
+    </p>
+  </section>
+
+  <nav class="dest-list" aria-label="Expeditions">
+
+    <button class="dest" data-loc="0" style="--d-accent:#6FE896">
+      <span class="dest-idx mono">01</span>
+      <span class="dest-body">
+        <span class="dest-name">NORTHERN LIGHTS</span>
+        <span class="dest-meta mono">the polar night &nbsp;·&nbsp; 69.6492° N, 18.9551° E</span>
+      </span>
+      <span class="dest-thumb"><img src="assets/northern-lights-01-hero.jpg" alt="" loading="lazy"></span>
+      <span class="dest-arrow mono">→</span>
+    </button>
+
+    <button class="dest" data-loc="1" style="--d-accent:#9EC5E4">
+      <span class="dest-idx mono">02</span>
+      <span class="dest-body">
+        <span class="dest-name">ANTARCTICA</span>
+        <span class="dest-meta mono">the white silence &nbsp;·&nbsp; 90.0000° S</span>
+      </span>
+      <span class="dest-thumb"><img src="assets/ant-01-hero.jpg" alt="" loading="lazy"></span>
+      <span class="dest-arrow mono">→</span>
+    </button>
+
+    <button class="dest" data-loc="2" style="--d-accent:#D9A05B">
+      <span class="dest-idx mono">03</span>
+      <span class="dest-body">
+        <span class="dest-name">DESERT</span>
+        <span class="dest-meta mono">the dry country &nbsp;·&nbsp; 38.2000° N, 109.9000° W</span>
+      </span>
+      <span class="dest-thumb"><img src="assets/desert-01-hero.jpg" alt="" loading="lazy"></span>
+      <span class="dest-arrow mono">→</span>
+    </button>
+
+    <button class="dest" data-loc="3" style="--d-accent:#8DA37B">
+      <span class="dest-idx mono">04</span>
+      <span class="dest-body">
+        <span class="dest-name">FOREST</span>
+        <span class="dest-meta mono">the canopy &nbsp;·&nbsp; 60.3867° N, 5.3221° E</span>
+      </span>
+      <span class="dest-thumb"><img src="assets/00-hero-forest-mist.jpg" alt="" loading="lazy"></span>
+      <span class="dest-arrow mono">→</span>
+    </button>
+
+    <button class="dest" data-loc="4" style="--d-accent:#9EB4C8">
+      <span class="dest-idx mono">05</span>
+      <span class="dest-body">
+        <span class="dest-name">MOUNTAIN</span>
+        <span class="dest-meta mono">thin air &nbsp;·&nbsp; 27.9881° N, 86.9250° E</span>
+      </span>
+      <span class="dest-thumb"><img src="assets/mtn-01-hero.jpg" alt="" loading="lazy"></span>
+      <span class="dest-arrow mono">→</span>
+    </button>
+
+    <button class="dest" data-loc="5" style="--d-accent:#9EC5E4">
+      <span class="dest-idx mono">06</span>
+      <span class="dest-body">
+        <span class="dest-name">OCEAN</span>
+        <span class="dest-meta mono">the deep &nbsp;·&nbsp; 11.3493° N, 142.2000° E</span>
+      </span>
+      <span class="dest-thumb"><img src="assets/ocean-01-hero.jpg" alt="" loading="lazy"></span>
+      <span class="dest-arrow mono">→</span>
+    </button>
+
+  </nav>
+
+  <footer class="hub-foot mono">
+    <span>stay on this page — the expeditions open inside it</span>
+    <span>type → Fraunces &amp; Space Grotesk · motion → GSAP · ph. placeholders → ASSETS.md</span>
+  </footer>
+</div>
+
+<!-- ══════════════════ STAGE — the expedition runs in here ══════════════════ -->
+<div class="stage" id="stage" hidden>
+  <iframe id="locFrame" title="Expedition" src="about:blank" scrolling="yes"></iframe>
+
+  <div class="stage-bar mono" id="stageBar">
+    <button class="sb-brand" id="sbBrand" data-cursor="atlas">WILDER&nbsp;ATLAS</button>
+    <span class="sb-loc"><span class="sb-idx" id="sbIdx">01</span> / 06 &nbsp;·&nbsp; <span id="sbName">NORTHERN LIGHTS</span></span>
+    <span class="sb-nav">
+      <button class="sb-btn" id="sbPrev" aria-label="Previous expedition" data-cursor="prev">‹</button>
+      <button class="sb-btn" id="sbNext" aria-label="Next expedition" data-cursor="next">›</button>
+      <button class="sb-btn sb-all" id="sbAll" aria-label="All expeditions" data-cursor="all">✦</button>
+    </span>
+  </div>
+</div>
+
+<!-- ══════════════════ VEIL — covers iframe swaps ══════════════════ -->
+<div class="veil" id="veil" aria-hidden="true"></div>
+
+<script src="vendor/gsap.min.js"></script>
+<script src="js/hub.js"></script>
+</body>
+</html>
